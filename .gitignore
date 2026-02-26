@@ -1,0 +1,10 @@
+﻿__pycache__/
+*.pyc
+logs/
+*.log
+.env
+.env.*
+config.json
+license.json
+build/
+dist/
